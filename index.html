@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="schema" content="AAI-E-MC2-S02-BOT01">
+<meta name="mapped-pc" content="PC 3.1 to 3.5">
+<title>Practice Bot · Deep Practice in Your Arena</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <div class="saa-header">
+    <div class="saa-brand">
+      <img src="assets/logo-mark.webp" alt="">
+      <span>SWIFT&nbsp;AI&nbsp;ACADEMY</span>
+    </div>
+    <div class="saa-header-actions">
+      <button type="button" id="help-btn" class="saa-icon-btn" title="Help">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.6 2.2c-.8.5-1.2 1-1.2 1.9"/><line x1="12" y1="16.8" x2="12.01" y2="16.8"/></svg>
+        <span class="sr" data-ui="helpB">Help</span>
+      </button>
+      <button type="button" id="restart-btn" class="saa-icon-btn" title="Start over">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><polyline points="4 4 4 9 9 9"/></svg>
+        <span class="sr" data-ui="restartB">Start over</span>
+      </button>
+    </div>
+  </div>
+
+  <main class="bot-card saa-card">
+    <div class="bot-top">
+      <div class="saa-eyebrow" data-ui="title">Practice Bot · Deep Practice in Your Arena</div>
+      <div class="prog-wrap">
+        <div id="prog" class="saa-dots seg4" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <span id="prog-txt" class="prog-txt"></span>
+      </div>
+    </div>
+
+    <div id="chat" class="chat" role="log" aria-live="polite" aria-relevant="additions"></div>
+
+    <div class="dock">
+      <div id="util" class="util"></div>
+      <div id="qr" class="qr"></div>
+      <form id="form" class="bar" autocomplete="off">
+        <label class="sr" for="inp">Message</label>
+        <input id="inp" type="text" maxlength="160" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type A, B, C or help">
+        <button id="send" type="submit" class="send" data-ui="send">Send</button>
+      </form>
+    </div>
+  </main>
+
+</div>
+<script src="bot-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
